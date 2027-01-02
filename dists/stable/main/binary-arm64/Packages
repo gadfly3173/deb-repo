@@ -1,32 +1,3 @@
-Package: dbx
-Version: 0.6.86-beta.20261229.1
-Architecture: arm64
-Installed-Size: 97724
-Maintainer: skyler
-Priority: optional
-Depends: libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Description: Open-source database management tool
- (none)
-Filename: pool/main/DBX_0.6.86_arm64.deb
-Size: 52274138
-MD5sum: d870d108fd22a597555e5fe4263179b6
-SHA256: 619737a0143cc3ec11847cab3955d131a03bb2013c5524cc01b0119ab2074501
-
-Package: cc-switch
-Version: 4.0.67
-Architecture: arm64
-Installed-Size: 76026
-Maintainer: Jason Young
-Priority: optional
-Homepage: https://ccswitch.io
-Depends: libssl3t64 | libssl3, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Description: All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools
- CC Switch is an All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools.
-Filename: pool/main/CC-Switch-v4.0.67-Linux-arm64.deb
-Size: 29789632
-MD5sum: eaf829d468692f58a4bedf720805cf4e
-SHA256: d822321312b5193cb9ee113a50a9a84e2702064b22e08ece32b5f1e0335c35be
-
 Package: sourcegit
 Version: 2026.26
 Priority: optional
@@ -40,20 +11,19 @@ Size: 24528876
 MD5sum: c7de5564f0d5c05d7a6d6529a52c0e17
 SHA256: 21b101287f541d444d6fa9d00d4e8d476e197e75442bab5e0f3d96b4ec89a64c
 
-Package: glab
-Version: 1.141.0
-Section: 
-Priority: optional
+Package: dbx
+Version: 0.6.86-beta.20261229.1
 Architecture: arm64
-Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
-Installed-Size: 54933
-Depends: git
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-Filename: pool/main/glab_1.141.0_linux_arm64.deb
-Size: 20125044
-MD5sum: bd2311ed5ced1207d28eef50f3e62f41
-SHA256: b840bc54c48c068986be17af7f6a84b05c5d3a16ffa6855587badff9af864b3e
+Installed-Size: 97724
+Maintainer: skyler
+Priority: optional
+Depends: libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Description: Open-source database management tool
+ (none)
+Filename: pool/main/DBX_0.6.86_arm64.deb
+Size: 52274138
+MD5sum: d870d108fd22a597555e5fe4263179b6
+SHA256: 619737a0143cc3ec11847cab3955d131a03bb2013c5524cc01b0119ab2074501
 
 Package: dbx-kylin
 Version: 0.6.86
@@ -70,4 +40,34 @@ Filename: pool/main/dbx-kylin_0.6.86_arm64.deb
 Size: 48969568
 MD5sum: 0705ecabceddf2f81852ef6629c60056
 SHA256: dec16ac9a62b3a7771c322f02ab67fa66adabbf777a2b9d5fe9234fda89a2c54
+
+Package: glab
+Version: 1.141.0
+Section: 
+Priority: optional
+Architecture: arm64
+Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
+Installed-Size: 54933
+Depends: git
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+Filename: pool/main/glab_1.141.0_linux_arm64.deb
+Size: 20125044
+MD5sum: bd2311ed5ced1207d28eef50f3e62f41
+SHA256: b840bc54c48c068986be17af7f6a84b05c5d3a16ffa6855587badff9af864b3e
+
+Package: cc-switch
+Version: 4.0.68
+Architecture: arm64
+Installed-Size: 76636
+Maintainer: Jason Young
+Priority: optional
+Homepage: https://ccswitch.io
+Depends: libssl3t64 | libssl3, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Description: All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools
+ CC Switch is an All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools.
+Filename: pool/main/CC-Switch-v4.0.68-Linux-arm64.deb
+Size: 30026572
+MD5sum: b8bf790132043369abba8b8060a06679
+SHA256: 81374066f184aa718e5b6140f305df6a39303aea5c7fbb3be1bfbb3c11ba41d8
 

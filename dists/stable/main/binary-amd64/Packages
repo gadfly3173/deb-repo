@@ -1,32 +1,15 @@
-Package: cc-switch
-Version: 4.0.67
+Package: reqable
+Version: 3.0.40
 Architecture: amd64
-Installed-Size: 77179
-Maintainer: Jason Young
 Priority: optional
-Homepage: https://ccswitch.io
-Depends: libssl3t64 | libssl3, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Description: All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools
- CC Switch is an All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools.
-Filename: pool/main/CC-Switch-v4.0.67-Linux-x86_64.deb
-Size: 27159540
-MD5sum: cd2d61ff0888a640cfe9526c60995316
-SHA256: fc0ee230b6b1677ce7420b8b0852416ef81236bb6715ae91db0b0881827cccc6
-
-Package: glab
-Version: 1.141.0
-Section: 
-Priority: optional
-Architecture: amd64
-Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
-Installed-Size: 59113
-Depends: git
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-Filename: pool/main/glab_1.141.0_linux_amd64.deb
-Size: 21999094
-MD5sum: 133bcfac6d85a3ee438be13ea54acac9
-SHA256: c9891fa7d9a5c8a68dfc5e2434f0dac48351ac2b7bfd4b00a4d7a5538bae5ed9
+Depends: ca-certificates
+Maintainer: Megatron King
+Homepage: https://reqable.com/
+Description: Advanced HTTP Productivity Tools!
+Filename: pool/main/reqable-app-linux-x86_64.deb
+Size: 26013216
+MD5sum: 2339a82d36c487a2366d1da6bf3c3939
+SHA256: 75d6c5924263810c992447bbb0be5c05ba666a64b383b99583fcebde45c62f32
 
 Package: dbx-kylin
 Version: 0.6.86
@@ -44,19 +27,35 @@ Size: 51111554
 MD5sum: 5ff29b2249ddbbc4ab2496d3b29da319
 SHA256: 98cca9e08be00813025495d35999bca409a644ae6cb9a09e345fcf357b9ed593
 
-Package: dbx
-Version: 0.6.86-beta.20261229.1
-Architecture: amd64
-Installed-Size: 109515
-Maintainer: skyler
+Package: glab
+Version: 1.141.0
+Section: 
 Priority: optional
-Depends: libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Description: Open-source database management tool
- (none)
-Filename: pool/main/DBX_0.6.86_amd64.deb
-Size: 54072300
-MD5sum: b4350db961a2d7f56151018f61e57470
-SHA256: 98b18cee037fccf3d7cc03e08ffb9e37e99fa4e9c5dd524f8750de78121baab3
+Architecture: amd64
+Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
+Installed-Size: 59113
+Depends: git
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+Filename: pool/main/glab_1.141.0_linux_amd64.deb
+Size: 21999094
+MD5sum: 133bcfac6d85a3ee438be13ea54acac9
+SHA256: c9891fa7d9a5c8a68dfc5e2434f0dac48351ac2b7bfd4b00a4d7a5538bae5ed9
+
+Package: cc-switch
+Version: 4.0.68
+Architecture: amd64
+Installed-Size: 77715
+Maintainer: Jason Young
+Priority: optional
+Homepage: https://ccswitch.io
+Depends: libssl3t64 | libssl3, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Description: All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools
+ CC Switch is an All-in-One Assistant for Claude Code, Codex, Gemini CLI & more AI coding tools.
+Filename: pool/main/CC-Switch-v4.0.68-Linux-x86_64.deb
+Size: 27311128
+MD5sum: 5895c46b77f3ce39d5b3a545cf119290
+SHA256: aa7b7cc9c3f1611774d2d60701d5ef03a0844826ec8ef85b6c7f0e1a93a5b58a
 
 Package: io.missioncenter
 Version: 1.2.0-1
@@ -78,18 +77,19 @@ Size: 21496952
 MD5sum: 9ec0054ced0ef548addaf8eb187aa5a9
 SHA256: ba1d774a09de627f25c5629e79a66482678054ddf802b46a3754132bdd03e294
 
-Package: reqable
-Version: 3.0.40
+Package: dbx
+Version: 0.6.86-beta.20261229.1
 Architecture: amd64
+Installed-Size: 109515
+Maintainer: skyler
 Priority: optional
-Depends: ca-certificates
-Maintainer: Megatron King
-Homepage: https://reqable.com/
-Description: Advanced HTTP Productivity Tools!
-Filename: pool/main/reqable-app-linux-x86_64.deb
-Size: 26013216
-MD5sum: 2339a82d36c487a2366d1da6bf3c3939
-SHA256: 75d6c5924263810c992447bbb0be5c05ba666a64b383b99583fcebde45c62f32
+Depends: libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Description: Open-source database management tool
+ (none)
+Filename: pool/main/DBX_0.6.86_amd64.deb
+Size: 54072300
+MD5sum: b4350db961a2d7f56151018f61e57470
+SHA256: 98b18cee037fccf3d7cc03e08ffb9e37e99fa4e9c5dd524f8750de78121baab3
 
 Package: sourcegit
 Version: 2026.26
